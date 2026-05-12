@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="estilos.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.ico" />
+		<title>Pizzeria Mangione</title>
+	</head>
+
+	<body>
+		<header>
+			<h1>Pizza Mangione</h1>
+			<nav>
+				<a class="navLink" href="">Inicio</a>
+				<a class="navLink activo" href="index.html">Menu</a>
+				<a class="navLink" href="pedidos.html">Pedidos</a>
+				<a class="navLink" href="">Mi cuenta</a>
+				<div class="carritoContainer">
+					<img
+						class="carrito"
+						src="assets/svg/carrito.svg"
+						alt="icono carrito"
+					/>
+				</div>
+			</nav>
+		</header>
+		<main class="main-menu">
+			<h2>Hacer pedido en linea</h2>
+			<img class="cargando" src="assets/imagenes/cargando.gif" alt="cargando" />
+			<section class="menu"></section>
+			<section class="menuCarrito">
+				<p class="carrito-titulo">Tu pedido</p>
+				<div class="carrito-pedido"></div>
+				<div class="carrito-abajo">
+					<p class="carrito-subtotal">Subtotal:</p>
+					<p class="carrito-sub cantidad">$0</p>
+					<p class="carrito-envio">Envio</p>
+					<p class="carrito-envio cantidad">$0</p>
+					<p class="carrito-total">Total</p>
+					<p class="carrito-total cantidad">$0</p>
+					<label for="direccion" class="carrito-label-direccion"
+						>Direccion de entrega</label
+					>
+					<input name="direccion" class="carrito-direccion-input" type="text" />
+					<button class="carrito-realizar-pedido">Realizar Pedido</button>
+				</div>
+				<dialog class="cargando-modal">
+					<img
+						class="cargando"
+						src="assets/imagenes/cargando.gif"
+						alt="cargando"
+					/>
+				</dialog>
+			</section>
+		</main>
+	</body>
+	<script src="scripts/menu.js" type="module" defer></script>
+</html>

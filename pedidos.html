@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="estilos.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.ico" />
+		<title>Pizzeria Mangione</title>
+	</head>
+
+	<body>
+		<header>
+			<h1>Pizza Mangione</h1>
+			<nav>
+				<a class="navLink" href="">Inicio</a>
+				<a class="navLink" href="index.html">Menu</a>
+				<a class="navLink activo" href="pedidos.html">Pedidos</a>
+				<a class="navLink" href="">Mi cuenta</a>
+			</nav>
+		</header>
+
+		<img
+			class="cargando-pedidos"
+			src="assets/imagenes/cargando.gif"
+			alt="cargando"
+		/>
+		<main class="main-pedidos">
+			<section class="pedidos"></section>
+		</main>
+	</body>
+	<script src="scripts/pedidos.js" type="module" defer></script>
+</html>
