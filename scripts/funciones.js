@@ -51,7 +51,9 @@ function agregarAcarrito(infoProd) {
 		`${prodQuery}>.prod-selector-cantidad>.prod-cantidad`,
 	).value;
 
-	const subtotal = cantidad * infoProd.precio_base + parseInt(cargoExtra);
+	const subtotal =
+		(parseInt(infoProd.precio_base) + parseInt(cargoExtra)) *
+		parseInt(cantidad);
 
 	const datosTarjeta = {
 		imagen: infoProd.imagen,
