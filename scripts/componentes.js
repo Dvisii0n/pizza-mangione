@@ -114,6 +114,7 @@ function crearSelectorTamaño(categoria) {
 function crearTarjetaCarrito(datos) {
 	const tarjeta = document.createElement("div");
 	tarjeta.className = "carrito-tarjeta";
+	tarjeta.setAttribute("data-id", datos.id);
 	const img = document.createElement("img");
 	img.className = "carrito-img";
 	img.src = datos.imagen;

@@ -56,6 +56,7 @@ function agregarAcarrito(infoProd) {
 		parseInt(cantidad);
 
 	const datosTarjeta = {
+		id: infoProd.id,
 		imagen: infoProd.imagen,
 		nombre: infoProd.nombre,
 		cantidad: cantidad,
